@@ -6,18 +6,21 @@ Volg de handleiding van ULYSSIS om LaTeX op je computer te installeren: ftp://ft
 De installers kan je hieronder vinden:
 
 ### Windows
-Installeer [TeX Live](ftp://ftp.ulyssis.org/workshops/LaTeX/installers/TeXLive.zip)
+* Installeer [TeX Live](ftp://ftp.ulyssis.org/workshops/LaTeX/installers/TeXLive.zip)
+* Installeer [TeXstudio voor Windows](https://github.com/texstudio-org/texstudio/releases/download/3.0.1/texstudio-3.0.1-win-qt5.exe)
 ### Mac OS X
-Installeer [MacTex](ftp://ftp.ulyssis.org/workshops/LaTeX/installers/MacTeX.pkg)
+* Installeer [MacTex](ftp://ftp.ulyssis.org/workshops/LaTeX/installers/MacTeX.pkg)
+* Installeer [TeXstudio voor Mac](https://github.com/texstudio-org/texstudio/releases/download/3.0.1/texstudio-3.0.1-osx.dmg)
 
-Linux: installeer TeX Live via je package manager
+### Linux
+installeer TeX Live en TeXstudio via je package manager
 * Fedora: https://docs.fedoraproject.org/en-US/neurofedora/latex/
-  * `sudo dnf install texlive-scheme-basic` Veel zaken ga je manueel moeten installeren
-  * `sudo dnf install texlive-scheme-medium` Mogelijk ga je sommige dingen manueel moeten installeren
-  * `sudo dnf install texlive-scheme-full`
+  * `sudo dnf install texstudio texlive-scheme-basic` Veel zaken ga je manueel moeten installeren
+  * `sudo dnf install texstudio texlive-scheme-medium` Mogelijk ga je sommige dingen manueel moeten installeren
+  * `sudo dnf install texstudio texlive-scheme-full`
 * Ubuntu: 
-  * `sudo apt install texlive-latex-recommended` mogelijk ga je enkele dingen missen en dus manueel moeten installeren
-  * `sudo apt install texlive-full` als je genoeg ruimte hebt
+  * `sudo apt install texstudio texlive-latex-recommended` mogelijk ga je enkele dingen missen en dus manueel moeten installeren
+  * `sudo apt install texstudio texlive-full` als je genoeg ruimte hebt
 
 
 ***
